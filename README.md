@@ -1,6 +1,6 @@
 # EV charging sector scouting with patent data
 
-*An investment banking case study by Team 09 · Innovation Management, Politecnico di Torino · 2026/27*
+*An investment banking case study · Innovation Management, Politecnico di Torino · 2026/27*
 
 **Where could a partner strengthen Toyota’s EV charging portfolio?** We analysed 54,274 patent families from the European Patent Office’s PATSTAT database and compared Toyota with 11 potential partners.
 
