@@ -5,7 +5,7 @@ SQLAlchemy code in `src/patstat_queries.py`, `src/01_extract.py`, `src/04_presen
 `src/05_future_score.py` (`extract`). The sector definition (CPC codes, keywords, exclusions, years) is in
 `config/sector.yaml`.
 
-**What is committed.** The full extracts are *not* committed (`.gitignore`); the extract commands in the README
+**What is committed.** The full extracts are *not* committed (`.gitignore`); the [extraction commands](../docs/reproduction.md#run-individual-stages)
 regenerate them. A small sample of the main tables is committed in `data/sample/` (see the last section).
 
 **Common rules for every extract**

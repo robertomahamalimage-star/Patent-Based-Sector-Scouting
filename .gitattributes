@@ -1,0 +1,8 @@
+# The external-source manifest checks exact bytes, including line endings.
+data/external/** -text
+data/external/iea_spending/categories.json text eol=crlf
+data/external/iea_spending/provenance.json text eol=crlf
+data/external/online_sources/EC_AFIR/metadata.json text eol=crlf
+data/external/online_sources/EC_AFIR/source.txt text eol=crlf
+data/external/social/report_sources.json text eol=crlf
+data/external/social/social_pest_observations.csv text eol=crlf
